@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Real Inc — $MRT Token</title>
+    
+    <link rel="stylesheet" href="mri.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.ethers.io/lib/ethers-5.2.umd.min.js"></script>
+</head>
+<body>
+
+    <!-- Animated background grid -->
+    <div class="bg-grid"></div>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo-block">
+                <span class="logo-icon">▣</span>
+                <h1 class="logo">MEGA REAL</h1>
+                <span class="logo-tag">INC</span>
+            </div>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#tokenomics">Tokenomics</a>
+                <a href="#roadmap">Roadmap</a>
+                <a href="#whitepaper">Whitepaper</a>
+                <a href="#team">Team</a>
+                <a href="#" id="connect-wallet-btn" class="btn btn-connect">Connect Wallet</a>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-text-content">
+                    <div class="hero-tag-row">
+                        <p class="crypto-tag">// Real World Assets on Chain</p>
+                        <div class="nft-badge">
+                            <span>RWA</span>
+                            <span class="badge-sub">NFT</span>
+                        </div>
+                    </div>
+
+                    <h2 class="hero-title">
+                        <span class="line-big">MEGA</span>
+                        <span class="line-stroke">REAL</span>
+                        <span class="line-small">TOKEN</span>
+                    </h2>
+
+                    <p class="hero-desc">Tokenizing the world's real assets.<br>Property. Equity. Trust. On-chain.</p>
+                    
+                    <div class="cta-group">
+                        <a href="#whitepaper" class="btn btn-primary">Read Whitepaper</a>
+                        <button id="open-ecosystem-btn" class="btn btn-secondary">Open Ecosystem</button>
+                    </div>
+
+                    <div class="hero-stats-bar">
+                        <div class="stat-item">
+                            <span class="stat-val">$42M+</span>
+                            <span class="stat-label">Assets Locked</span>
+                        </div>
+                        <div class="stat-divider">|</div>
+                        <div class="stat-item">
+                            <span class="stat-val">12K+</span>
+                            <span class="stat-label">Holders</span>
+                        </div>
+                        <div class="stat-divider">|</div>
+                        <div class="stat-item">
+                            <span class="stat-val">99.9%</span>
+                            <span class="stat-label">Uptime</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ticker-box">
+                    <div class="ticker-header">
+                        <span class="ticker-dot live-dot"></span>
+                        <h4>$MRT Live Price</h4>
+                    </div>
+                    <div class="crypto-ticker" id="crypto-ticker">
+                        <div class="ticker-value">$<span id="price-val">0.8420</span></div>
+                        <div class="ticker-change positive" id="price-change">▲ +3.47%</div>
+                    </div>
+                    <div class="ticker-details">
+                        <div class="td-row"><span>Vol 24h</span><span class="mono">$1.2M</span></div>
+                        <div class="td-row"><span>Market Cap</span><span class="mono">$842K</span></div>
+                        <div class="td-row"><span>Supply</span><span class="mono">1,000,000</span></div>
+                    </div>
+                    <a href="#tokenomics" class="btn btn-ticker-cta">Buy $MRT</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h3><span class="section-num">01 /</span> About Mega Real</h3>
+                <div class="about-intro">
+                    <p>Mega Real Inc bridges the trillion-dollar real-world asset market with decentralized finance. Every $MRT token is backed by verified, audited physical assets — from commercial property to commodity equity.</p>
+                </div>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon-box">🏛️</div>
+                        <h4>// Asset Backing</h4>
+                        <p>Every token is backed 1:1 by verified real-world assets held in regulated custodians.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon-box">🔐</div>
+                        <h4>// Security</h4>
+                        <p>Triple-audited smart contracts. Transparent on-chain transactions. Zero custody risk.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon-box">🗳️</div>
+                        <h4>// DAO Governance</h4>
+                        <p>$MRT holders vote on asset acquisitions, protocol upgrades, and treasury allocation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ECOSYSTEM -->
+        <section id="ecosystem" class="ecosystems-section">
+            <div class="container">
+                <h3><span class="section-num">02 /</span> Our Ecosystem</h3>
+                <p class="section-sub">Mega Real unites multiple RWA verticals under one decentralized protocol:</p>
+                <div class="project-list grid-4">
+                    <div class="project-card" style="border-top: 4px solid var(--color-accent);">
+                        <h4>MRT Finance 💰</h4>
+                        <p>DeFi dashboard for tracking your tokenized asset portfolio.</p>
+                        <a href="#" class="link-more">Launch App ›</a>
+                    </div>
+                    <div class="project-card" style="border-top: 4px solid #7c6af7;">
+                        <h4>MRT Property 🏠</h4>
+                        <p><span class="badge-status alpha">ALPHA</span></p>
+                        <p>Fractional real estate ownership. Buy a floor. Own a city.</p>
+                        <a href="#" class="link-more">Launch App ›</a>
+                    </div>
+                    <div class="project-card" style="border-top: 4px solid #e879a1;">
+                        <h4>MRT Vault 🔒</h4>
+                        <p><span class="badge-status beta">BETA</span></p>
+                        <p>Stake $MRT, earn yield backed by real-world rents and returns.</p>
+                        <a href="#" class="link-more">Launch App ›</a>
+                    </div>
+                    <div class="project-card locked-card">
+                        <h4>[Classified] 🛸</h4>
+                        <p>Coming Q3 2026</p>
+                        <span class="link-more locked">Access Denied ›</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM -->
+        <section id="team" class="founder-section">
+            <div class="container">
+                <h3><span class="section-num">03 /</span> Leadership</h3>
+                <div class="team-grid">
+                    <div class="founder-card">
+                        <div class="founder-photo">
+                            <div class="photo-placeholder">MR</div>
+                        </div>
+                        <div class="founder-info">
+                            <h4>// Marcus Reed</h4>
+                            <p class="founder-role">CEO & Co-Founder</p>
+                            <p>10+ years in real estate finance. Former Goldman Sachs. Building the on-chain future of tangible assets.</p>
+                            <div class="founder-links">
+                                <a href="#">X ›</a>
+                                <a href="#">LinkedIn ›</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-photo">
+                            <div class="photo-placeholder">AL</div>
+                        </div>
+                        <div class="founder-info">
+                            <h4>// Aria Lim</h4>
+                            <p class="founder-role">CTO & Co-Founder</p>
+                            <p>Solidity expert. Former Protocol Labs. Architecting the smart contract backbone of Mega Real.</p>
+                            <div class="founder-links">
+                                <a href="#">X ›</a>
+                                <a href="#">GitHub ›</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOKENOMICS -->
+        <section id="tokenomics" class="tokenomics-section">
+            <div class="container">
+                <h3><span class="section-num">04 /</span> $MRT Tokenomics</h3>
+                <p class="section-sub">Transparent. Fixed. On-chain.</p>
+                <div class="token-details">
+                    <div class="token-info-col">
+                        <ul class="token-list">
+                            <li><span class="key">Name:</span><span class="val">Mega Real Token</span></li>
+                            <li><span class="key">Ticker:</span><span class="val">$MRT</span></li>
+                            <li><span class="key">Total Supply:</span><span class="val">1,000,000 MRT</span></li>
+                            <li><span class="key">Blockchain:</span><span class="val">Solana</span></li>
+                            <li><span class="key">Token Type:</span><span class="val">RWA / Utility</span></li>
+                            <li><span class="key">Decimals:</span><span class="val">9</span></li>
+                        </ul>
+                    </div>
+                    <div class="token-chart-col">
+                        <div class="donut-wrap">
+                            <svg class="donut-chart" viewBox="0 0 200 200" width="200" height="200">
+                                <!-- 40% Public Sale -->
+                                <circle class="donut-seg seg1" cx="100" cy="100" r="70" fill="none" stroke="var(--color-accent)" stroke-width="30"
+                                    stroke-dasharray="175.93 263.89" stroke-dashoffset="0"/>
+                                <!-- 25% Ecosystem -->
+                                <circle class="donut-seg seg2" cx="100" cy="100" r="70" fill="none" stroke="#7c6af7" stroke-width="30"
+                                    stroke-dasharray="109.96 329.87" stroke-dashoffset="-175.93"/>
+                                <!-- 20% Team (vested) -->
+                                <circle class="donut-seg seg3" cx="100" cy="100" r="70" fill="none" stroke="#e879a1" stroke-width="30"
+                                    stroke-dasharray="87.96 351.86" stroke-dashoffset="-285.88"/>
+                                <!-- 15% Treasury -->
+                                <circle class="donut-seg seg4" cx="100" cy="100" r="70" fill="none" stroke="#ffd166" stroke-width="30"
+                                    stroke-dasharray="65.97 373.86" stroke-dashoffset="-373.84"/>
+                                <circle cx="100" cy="100" r="55" fill="var(--color-background)"/>
+                                <text x="100" y="96" text-anchor="middle" class="donut-label-main">$MRT</text>
+                                <text x="100" y="112" text-anchor="middle" class="donut-label-sub">1M Supply</text>
+                            </svg>
+                        </div>
+                        <div class="legend">
+                            <div class="legend-item"><span class="dot" style="background:var(--color-accent)"></span>40% Public Sale</div>
+                            <div class="legend-item"><span class="dot" style="background:#7c6af7"></span>25% Ecosystem</div>
+                            <div class="legend-item"><span class="dot" style="background:#e879a1"></span>20% Team (Vested)</div>
+                            <div class="legend-item"><span class="dot" style="background:#ffd166"></span>15% Treasury</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROADMAP -->
+        <section id="roadmap" class="roadmap-section">
+            <div class="container">
+                <h3><span class="section-num">05 /</span> Roadmap</h3>
+                <div class="roadmap-steps">
+                    <div class="step done">
+                        <span class="step-status">✓ DONE</span>
+                        <span class="quarter">Q4 2025</span>
+                        <h4>Testnet Launch</h4>
+                        <p>Smart contracts deployed. MRT Finance & Vault live on devnet.</p>
+                    </div>
+                    <div class="step current">
+                        <span class="step-status active-pulse">● NOW</span>
+                        <span class="quarter">Q1 2026</span>
+                        <h4>Public Sale & Audit</h4>
+                        <p>$MRT public launch. Third-party security audit completed.</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-status upcoming">◌ SOON</span>
+                        <span class="quarter">Q2 2026</span>
+                        <h4>Mainnet & DEX Listing</h4>
+                        <p>Full mainnet launch. $MRT listed on major DEXs. Property module live.</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-status upcoming">◌ FUTURE</span>
+                        <span class="quarter">Q4 2026</span>
+                        <h4>Global Expansion</h4>
+                        <p>Multi-chain bridge. Institutional partnerships. [Project X] reveal.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHITEPAPER -->
+        <section id="whitepaper" class="whitepaper-section">
+            <div class="container">
+                <h3><span class="section-num">06 /</span> Whitepaper</h3>
+                <div class="whitepaper-box">
+                    <div class="wp-icon">📄</div>
+                    <div class="wp-text">
+                        <h4>Mega Real Inc — Technical Whitepaper v1.2</h4>
+                        <p class="mono">Last updated: Q1 2026 · 48 pages · PDF</p>
+                        <p>Full technical breakdown of tokenomics, legal structure, smart contract architecture, and RWA custody model.</p>
+                    </div>
+                    <a href="#" class="btn btn-primary">Download PDF ›</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-icon">▣</span>
+                    <span class="footer-logo">MEGA REAL INC</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Telegram</a>
+                    <a href="#">Twitter / X</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">Discord</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="mono">&copy; 2026 Mega Real Inc. All rights reserved. $MRT is not financial advice.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ECOSYSTEM MODAL -->
+    <div id="ecosystem-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h3>// Mega Real Ecosystem Hub</h3>
+            <p class="modal-subtitle">Select a decentralized application (dApp)</p>
+            <div class="modal-grid">
+                <a href="#" class="modal-card">
+                    <div class="card-icon">💰</div>
+                    <div class="card-text">
+                        <h4>MRT Finance</h4>
+                        <p>Portfolio dashboard & tracker.</p>
+                    </div>
+                    <span class="status-badge live">LIVE</span>
+                </a>
+                <a href="#" class="modal-card">
+                    <div class="card-icon">🏠</div>
+                    <div class="card-text">
+                        <h4>MRT Property</h4>
+                        <p>Fractional real estate protocol.</p>
+                    </div>
+                    <span class="status-badge alpha">ALPHA</span>
+                </a>
+                <a href="#" class="modal-card">
+                    <div class="card-icon">🔒</div>
+                    <div class="card-text">
+                        <h4>MRT Vault</h4>
+                        <p>Stake & earn real-world yields.</p>
+                    </div>
+                    <span class="status-badge" style="background:#b388ff;color:#000;">BETA</span>
+                </a>
+                <div class="modal-card secret">
+                    <div class="card-icon">🛸</div>
+                    <div class="card-text">
+                        <h4>[Project X]</h4>
+                        <p>Coming Q3 2026.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="mri.js"></script>
+</body>
+</html>
